@@ -1,0 +1,84 @@
+.title1 {
+    line-height: 10px;
+    text-align: center;
+}
+
+.title2 {
+    line-height: 1px;
+    text-align: center;
+    font-weight: normal;
+}
+
+.title3 {
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.title4 {
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.content {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.doc {
+    font-size: 18px;
+    font-weight: bold;
+    text-align: right;
+}
+
+.doc1 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.submenu1 {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.submenu2 {
+    font-size: 14px;
+}
+
+.submenutd {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.sign {
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    width: 70px;
+    /* Adjust the width as needed */
+    padding: 7px;
+    /* border: 1px solid #ccc; */
+}
+
+.part {
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid #000000;
+}
+
+.part1 {
+    font-size: 13px;
+    text-align: center;
+    border: 1px solid #000000;
+}
